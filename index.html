@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#140609" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="阿卡德梅典藏" />
+  <title>阿卡德梅典藏 · 暗喻幻想：ReFantazio</title>
+  <meta name="description" content="《暗喻幻想：ReFantazio》游戏画风典藏攻略站：全46阿基态与7王家前置规划器、14位支持者COOP、主线截止期限与Boss弱点、三龙试炼与二周目默示录红龙、8场辩论、7本藏书与黄金虫速查。" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <!-- Subtle Woodcut Halftone & Vignette Atmospheric Layer -->
+  <div class="atmosphere-layer" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Mobile Drawer Backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Left Navigation: Akademeia Illuminated Grimoire Spine -->
+    <aside id="sidebar" class="sidebar" aria-label="阿卡德梅典藏目录">
+      <div class="sidebar-ornament-top" aria-hidden="true">
+        <span>✦ EUCHRONIA ROYAL ARCHIVE ✦</span>
+      </div>
+
+      <div class="sidebar-brand">
+        <div class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.7" />
+            <circle cx="40" cy="40" r="29" stroke="currentColor" stroke-width="1.2" opacity="0.9" />
+            <polygon points="40,7 69,56 11,56" stroke="currentColor" stroke-width="1.8" fill="none" />
+            <polygon points="40,73 69,24 11,24" stroke="var(--crimson-bright)" stroke-width="1.3" opacity="0.85" fill="none" />
+            <polygon points="40,18 46,34 62,40 46,46 40,62 34,46 18,40 34,34" stroke="currentColor" stroke-width="1.4" fill="var(--gold-dim)" />
+            <circle cx="40" cy="40" r="4.5" fill="var(--crimson-bright)" stroke="currentColor" stroke-width="1.4" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-kicker">METAPHOR: ReFANTAZIO</span>
+          <h1 class="brand-title">阿卡德梅典藏</h1>
+          <span class="brand-sub">幻想即现实 · 全攻略手抄本</span>
+        </div>
+      </div>
+
+      <!-- Press-Turn Inspired Royal Progress Meter -->
+      <div class="sidebar-progress-card">
+        <div class="progress-card-head">
+          <span class="progress-label">王权试炼 · 白金完成度</span>
+          <strong id="sidebar-progress-pct" class="progress-pct">0%</strong>
+        </div>
+        <div class="press-turn-strip" id="sidebar-press-turns" aria-hidden="true">
+          <span class="pt-gem"></span><span class="pt-gem"></span><span class="pt-gem"></span><span class="pt-gem"></span>
+          <span class="pt-gem"></span><span class="pt-gem"></span><span class="pt-gem"></span><span class="pt-gem"></span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sidebar-progress-bar">
+          <div class="progress-fill" id="sidebar-progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="progress-meta" id="sidebar-progress-meta">已记录 0 / 93 项白金要素</div>
+      </div>
+
+      <nav class="sidebar-nav" id="main-nav">
+        <a href="#overview" class="nav-link" data-route="overview">
+          <span class="nav-roman" aria-hidden="true">I</span>
+          <span class="nav-copy">
+            <strong>总览与开荒</strong>
+            <small>核心机制 · 8条铁律 · 五维星图</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#walkthrough" class="nav-link" data-route="walkthrough">
+          <span class="nav-roman" aria-hidden="true">II</span>
+          <span class="nav-copy">
+            <strong>流程与高难 Boss</strong>
+            <small>主线期限 · 弱点铭牌 · 三龙与红龙</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#calendar" class="nav-link" data-route="calendar">
+          <span class="nav-roman" aria-hidden="true">III</span>
+          <span class="nav-copy">
+            <strong>逐日日程攻略</strong>
+            <small>6–10月白夜安排 · 限时与辩论日</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#archetypes" class="nav-link" data-route="archetypes">
+          <span class="nav-roman" aria-hidden="true">IV</span>
+          <span class="nav-copy">
+            <strong>46 阿基态与王家</strong>
+            <small>阿卡德梅研习树 · 王家前置规划</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#followers" class="nav-link" data-route="followers">
+          <span class="nav-roman" aria-hidden="true">V</span>
+          <span class="nav-copy">
+            <strong>14 位支持者 COOP</strong>
+            <small>Rank 1–8 全奖励 · 八星羁绊槽</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#compendium" class="nav-link" data-route="compendium">
+          <span class="nav-roman" aria-hidden="true">VI</span>
+          <span class="nav-copy">
+            <strong>速查与全收集</strong>
+            <small>8辩论 · 7藏书 · 黄金虫 · 至高一匙</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a href="#platinum" class="nav-link" data-route="platinum">
+          <span class="nav-roman" aria-hidden="true">VII</span>
+          <span class="nav-copy">
+            <strong>真结局与白金路线</strong>
+            <small>恐化结晶分支 · 双周目加冕</small>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">›</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn-ornate btn-block" id="btn-open-backup">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          手稿存档备份 / 恢复
+        </button>
+        <p class="sidebar-credit">本地离线保存 · 随时双主题切换</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-only" id="btn-menu-toggle" aria-label="展开导航菜单">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+
+          <!-- Game-HUD Inspired Chapter Plate -->
+          <div class="hud-plate">
+            <span class="hud-roman" id="topbar-current-roman">I</span>
+            <div class="hud-meta">
+              <span class="crumb-root">尤克罗尼亚王权志</span>
+              <span id="topbar-current-title" class="crumb-current">总览与开荒</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="hud-calendar-pill" title="尤克罗尼亚王选纪事：6月2日 – 10月26日">
+            <span>✦ 王历 6/2–10/26</span>
+          </div>
+          <button type="button" class="search-trigger" id="btn-open-search" aria-label="打开全局搜索">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <span class="search-placeholder">检索阿基态、支持者、Boss、辩论、绝版书…</span>
+            <kbd class="kbd-hint">Ctrl K</kbd>
+          </button>
+
+          <button type="button" class="theme-pill-btn" id="btn-theme-toggle" title="循环切换三套游戏画风：阿卡德梅暗金 / 王都绯红手稿 / 幻想小说羊皮卷" aria-label="切换画风主题">
+            <span id="theme-icon-dot" class="theme-dot" aria-hidden="true">❖</span>
+            <span id="theme-label-text" class="theme-label">绯红手稿</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="app-content" class="app-content" tabindex="-1">
+        <!-- Dynamic Route Views Rendered by js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div id="search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+    <div class="modal-panel modal-search">
+      <div class="search-modal-head">
+        <span class="search-crest" aria-hidden="true">✦</span>
+        <input id="global-search-input" type="search" placeholder="输入关键词：如 王家战士、玛丽亚、嫉妒之人、默示录红龙、如魔法般的未来、拉弗莱斯…" autocomplete="off" />
+        <button type="button" class="icon-btn" id="btn-close-search" aria-label="关闭搜索">✕</button>
+      </div>
+      <h2 id="search-modal-title" class="sr-only">全局攻略检索</h2>
+      <div id="global-search-results" class="search-results"></div>
+      <div class="search-modal-foot">
+        <span>覆盖全 46 阿基态 · 14 支持者 · 主线与三龙/红龙 · 8 辩论 · 7 藏书 · 黄金虫</span>
+        <span>ESC 关闭</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup / Restore Progress Modal -->
+  <div id="backup-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="backup-modal-title" hidden>
+    <div class="modal-panel modal-backup">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">AKADEMEIA LEDGER · 莫尔的备忘录</span>
+          <h2 id="backup-modal-title">手稿进度存档管理</h2>
+        </div>
+        <button type="button" class="icon-btn" id="btn-close-backup" aria-label="关闭窗口">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">你的全部进度勾选（阿基态精通、王家前置、支持者八星羁绊、辩论赛、藏书、黄金虫阶梯、高难龙 Boss 与白金清单）均保存在本地 <code>localStorage</code>，可随时导出 JSON 跨设备迁移。</p>
+        <div class="backup-actions">
+          <button type="button" class="btn-primary" id="btn-export-json">导出手稿 JSON</button>
+          <label class="btn-secondary file-label">
+            导入手稿 JSON
+            <input type="file" id="input-import-json" accept="application/json" hidden />
+          </label>
+          <button type="button" class="btn-danger" id="btn-reset-progress">清空全部进度</button>
+        </div>
+        <div id="backup-status" class="backup-status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (Thumb-Friendly) -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="手机快捷导航">
+    <a href="#overview" class="mbn-item" data-route="overview">
+      <span class="mbn-roman">I</span>
+      <span class="mbn-label">总览</span>
+    </a>
+    <a href="#calendar" class="mbn-item" data-route="calendar">
+      <span class="mbn-roman">III</span>
+      <span class="mbn-label">逐日</span>
+    </a>
+    <a href="#archetypes" class="mbn-item" data-route="archetypes">
+      <span class="mbn-roman">IV</span>
+      <span class="mbn-label">阿基态</span>
+    </a>
+    <a href="#followers" class="mbn-item" data-route="followers">
+      <span class="mbn-roman">V</span>
+      <span class="mbn-label">支持者</span>
+    </a>
+    <button type="button" class="mbn-item" id="btn-mbn-more" aria-label="展开全部 7 大目录">
+      <span class="mbn-roman">≡</span>
+      <span class="mbn-label">全部</span>
+    </button>
+  </nav>
+
+  <!-- Floating Back-to-Top Diamond Crest -->
+  <button type="button" id="btn-scroll-top" class="scroll-top-btn" aria-label="回到页面顶部" title="回到顶部" hidden>
+    <span>↑</span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Ordered Classic Scripts (100% file:// & HTTP compatible) -->
+  <script defer src="js/data/overview.js"></script>
+  <script defer src="js/data/walkthrough.js"></script>
+  <script defer src="js/data/calendar.js"></script>
+  <script defer src="js/data/archetypes.js"></script>
+  <script defer src="js/data/followers.js"></script>
+  <script defer src="js/data/compendium.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
